@@ -1,0 +1,21 @@
+# Portfolio de Nazareno Tondini - Versión v18 (Corrección Definitiva)
+
+Esta versión soluciona TODOS los errores reportados, garantizando un funcionamiento profesional.
+
+## Correcciones Críticas Realizadas
+1. **Menú de Navegación:** Ahora tiene un fondo negro sólido (no transparente) para garantizar que los enlaces sean legibles en todo momento, sin importar la imagen de fondo.
+2. **Spotify:** Se han corregido los enlaces de los álbumes "Episodio Piloto" y "DesNudos" para que los reproductores funcionen correctamente.
+3. **Videos de Google Drive:** Se han actualizado todos los enlaces para usar el modo "preview", solucionando el error de "archivo no existe".
+4. **Textos de Servicios:** Se han reemplazado los textos genéricos por las descripciones exactas que proporcionaste (Sound Design, Game Audio, Composition & Arrangement).
+5. **Game Audio:** Se ha añadido el video de demostración que faltaba y se han verificado los enlaces a los juegos de la Global Game Jam.
+
+## Instrucciones de Instalación (GitHub Pages)
+
+1. **Descarga** el archivo `naza_portfolio_v18.zip`.
+2. **Descomprime** el archivo en tu computadora.
+3. **Sube el CONTENIDO** de la carpeta descomprimida a tu repositorio de GitHub.
+   - Asegúrate de que el archivo `index.html` esté en la raíz.
+4. **Espera unos minutos** a que GitHub Pages actualice.
+5. **Visita tu sitio.**
+
+¡Gracias por tu paciencia! Esta versión cumple con los estándares profesionales que necesitas.
